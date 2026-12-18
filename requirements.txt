@@ -1,0 +1,6 @@
+streamlit>=1.40,<2
+pandas>=2.2,<3
+numpy
+scikit-learn
+plotly
+langgraph
